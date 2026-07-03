@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autonomous-noc-root-cause-analysis"
+version = "0.1.0"
+description = "Synthetic NOC root cause analysis and remediation briefing lab"
+requires-python = ">=3.11"
+dependencies = [
+  "pandas>=2.2",
+]
+
+[project.scripts]
+noc-rca = "autonomous_noc_rca.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,5 @@
+flowchart LR
+    E[Synthetic NOC events] --> C[RCA classifier]
+    C --> S[Severity scoring]
+    S --> R[Remediation recommendations]
+    R --> M[Markdown incident report]

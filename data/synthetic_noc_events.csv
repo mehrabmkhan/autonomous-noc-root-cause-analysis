@@ -1,0 +1,61 @@
+event_id,site,service,signal,metric_value,duration_minutes,affected_devices,customer_impact
+EVT-0001,Toronto-DC1,WAN,packet_loss,8.57,19,16,medium
+EVT-0002,Scarborough-Branch,Core routing,bgp_flap,10.81,73,4,high
+EVT-0003,Toronto-DC1,Campus access,switch_unreachable,1.49,22,25,high
+EVT-0004,Ottawa-Edge,Core routing,bgp_flap,14.84,73,8,high
+EVT-0005,Toronto-DC1,DNS,dns_timeout,37.78,31,14,medium
+EVT-0006,Scarborough-Branch,Edge firewall,cpu_high,90.83,30,11,medium
+EVT-0007,Scarborough-Branch,Access switching,crc_errors,195.55,51,13,medium
+EVT-0008,Toronto-DC1,Edge firewall,cpu_high,83.95,89,19,high
+EVT-0009,Ottawa-Edge,WAN,packet_loss,7.86,28,27,high
+EVT-0010,Ottawa-Edge,WAN,packet_loss,9.31,72,3,high
+EVT-0011,Mississauga-HQ,Campus access,switch_unreachable,1.14,32,26,high
+EVT-0012,Scarborough-Branch,Core routing,bgp_flap,14.22,87,11,high
+EVT-0013,Ottawa-Edge,Edge firewall,cpu_high,83.4,38,2,medium
+EVT-0014,Mississauga-HQ,Edge firewall,cpu_high,103.67,88,21,high
+EVT-0015,Scarborough-Branch,Core routing,bgp_flap,12.46,17,24,high
+EVT-0016,Mississauga-HQ,DNS,dns_timeout,29.78,74,20,high
+EVT-0017,Mississauga-HQ,WAN,packet_loss,11.17,29,6,high
+EVT-0018,Ottawa-Edge,Campus access,switch_unreachable,1.16,90,4,high
+EVT-0019,Toronto-DC1,Access switching,crc_errors,263.78,88,10,high
+EVT-0020,Ottawa-Edge,Edge firewall,cpu_high,62.16,47,7,medium
+EVT-0021,Toronto-DC1,Edge firewall,cpu_high,83.4,11,26,high
+EVT-0022,Scarborough-Branch,Campus access,switch_unreachable,0.91,29,4,low
+EVT-0023,Mississauga-HQ,Access switching,crc_errors,174.04,24,6,medium
+EVT-0024,Toronto-DC1,Access switching,crc_errors,227.08,67,20,high
+EVT-0025,Ottawa-Edge,WAN,packet_loss,9.11,22,16,medium
+EVT-0026,Ottawa-Edge,WAN,packet_loss,6.5,67,9,high
+EVT-0027,Ottawa-Edge,Access switching,crc_errors,262.97,6,8,medium
+EVT-0028,Toronto-DC1,Core routing,bgp_flap,13.63,21,2,high
+EVT-0029,Scarborough-Branch,DNS,dns_timeout,43.27,83,28,high
+EVT-0030,Scarborough-Branch,Core routing,bgp_flap,12.92,43,27,high
+EVT-0031,Ottawa-Edge,DNS,dns_timeout,32.4,76,15,high
+EVT-0032,Ottawa-Edge,Core routing,bgp_flap,9.52,29,17,medium
+EVT-0033,Mississauga-HQ,Access switching,crc_errors,202.47,64,23,high
+EVT-0034,Ottawa-Edge,Campus access,switch_unreachable,1.43,42,7,medium
+EVT-0035,Ottawa-Edge,DNS,dns_timeout,44.03,26,25,high
+EVT-0036,Ottawa-Edge,Core routing,bgp_flap,12.84,36,5,high
+EVT-0037,Scarborough-Branch,Access switching,crc_errors,246.17,59,7,medium
+EVT-0038,Toronto-DC1,Access switching,crc_errors,198.44,9,24,high
+EVT-0039,Mississauga-HQ,Edge firewall,cpu_high,90.39,40,20,high
+EVT-0040,Ottawa-Edge,Core routing,bgp_flap,13.45,9,13,medium
+EVT-0041,Mississauga-HQ,Edge firewall,cpu_high,91.91,30,23,high
+EVT-0042,Scarborough-Branch,Campus access,switch_unreachable,1.44,19,12,medium
+EVT-0043,Ottawa-Edge,WAN,packet_loss,7.39,84,8,high
+EVT-0044,Scarborough-Branch,Campus access,switch_unreachable,0.1,89,9,high
+EVT-0045,Ottawa-Edge,Edge firewall,cpu_high,77.33,13,2,medium
+EVT-0046,Ottawa-Edge,WAN,packet_loss,8.64,40,1,high
+EVT-0047,Mississauga-HQ,Access switching,crc_errors,192.75,41,25,high
+EVT-0048,Scarborough-Branch,Edge firewall,cpu_high,125.36,34,25,high
+EVT-0049,Toronto-DC1,DNS,dns_timeout,29.65,85,5,high
+EVT-0050,Toronto-DC1,Campus access,switch_unreachable,0.89,29,19,high
+EVT-0051,Mississauga-HQ,Access switching,crc_errors,275.23,68,18,high
+EVT-0052,Ottawa-Edge,Access switching,crc_errors,198.57,54,26,high
+EVT-0053,Toronto-DC1,Campus access,switch_unreachable,1.65,75,7,high
+EVT-0054,Toronto-DC1,DNS,dns_timeout,27.96,35,8,medium
+EVT-0055,Toronto-DC1,Edge firewall,cpu_high,89.88,46,22,high
+EVT-0056,Ottawa-Edge,Access switching,crc_errors,238.73,67,8,high
+EVT-0057,Ottawa-Edge,Core routing,bgp_flap,10.6,11,25,high
+EVT-0058,Scarborough-Branch,Core routing,bgp_flap,15.61,61,18,high
+EVT-0059,Ottawa-Edge,WAN,packet_loss,9.04,68,1,high
+EVT-0060,Mississauga-HQ,Edge firewall,cpu_high,74.32,5,22,high
